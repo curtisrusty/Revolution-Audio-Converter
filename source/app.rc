@@ -1,0 +1,46 @@
+1 ICON "logo.ico"
+
+1 VERSIONINFO
+FILEVERSION 2,8,8,0
+PRODUCTVERSION 2,8,8,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "CuriSRustY"
+   VALUE "FileDescription", "Revolution Audio Converter"
+   VALUE "FileVersion", "2.8.8"
+   VALUE "ProductName", "Revolution Audio Converter"
+   VALUE "ProductVersion", "2.8.8"
+   VALUE "OriginalFilename", "Revolution Audio Converter.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
+
+103 DIALOGEX 0, 0, 210, 140
+STYLE 0x82C80080
+CAPTION "Revolution Audio Converter"
+BEGIN
+END
+
+201 RCDATA "../brstm_converter.exe"
+
+203 RCDATA "../sources.zip"
+210 RCDATA "../vgmstream/vgmstream-cli.exe"
+211 RCDATA "../vgmstream/avcodec-vgmstream-63.dll"
+212 RCDATA "../vgmstream/avformat-vgmstream-63.dll"
+213 RCDATA "../vgmstream/avutil-vgmstream-61.dll"
+214 RCDATA "../vgmstream/libcelt-0061.dll"
+215 RCDATA "../vgmstream/libcelt-0110.dll"
+216 RCDATA "../vgmstream/libmpg123-0.dll"
+217 RCDATA "../vgmstream/libspeex-1.dll"
+218 RCDATA "../vgmstream/libvorbis.dll"
+219 RCDATA "../vgmstream/swresample-vgmstream-7.dll"
+2 ICON "kaspi.ico"
