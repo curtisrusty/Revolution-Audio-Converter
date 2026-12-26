@@ -1,42 +1,53 @@
 # Revolution Audio Converter
 
-**Русский** · [English](README.en.md)
+**English** · [Русский](README-RU.md)
 
-**Windows 10/11 x64** · Версия **2.8.8** · Автор **CuriSRustY**
+**Windows 10/11 x64** · Version **2.8.8** · By **CuriSRustY**
 
-[Скачать EXE для Windows](https://github.com/curtisrusty/Revolution-Audio-Converter/releases/download/v2.8.8/Revolution-Audio-Converter-2.8.8-x64.exe) · [Все релизы](https://github.com/curtisrusty/Revolution-Audio-Converter/releases) · [Руководство](README_RU.txt)
+[Download the Windows EXE](https://github.com/curtisrusty/Revolution-Audio-Converter/releases/download/v2.8.8/Revolution-Audio-Converter-2.8.8-x64.exe) · [Download ZIP](https://github.com/curtisrusty/Revolution-Audio-Converter/releases/download/v2.8.8/Revolution-Audio-Converter-2.8.8-x64.zip) · [All releases](https://github.com/curtisrusty/Revolution-Audio-Converter/releases)
 
-Конвертер игрового аудио для Windows. Извлекайте звук из файлов Nintendo, готовьте WAV, MP3 и FLAC для игровых проектов и обрабатывайте целые папки за один запуск. Интерфейс доступен на русском и английском языках.
+A Windows desktop app for Nintendo game audio. Extract voice clips, convert WAV, MP3 and FLAC inputs into game formats, and process entire folders in a single batch. The interface is available in English and Russian.
 
-## Быстрый старт
+![Revolution Audio Converter](docs/main.png)
 
-1. Скачайте EXE и запустите его. Установка не требуется.
-2. Перетащите файлы или папку в окно. Выберите запись и нажмите **Слушать** для проверки звука.
-3. Выберите формат результата. Например, для извлечения озвучки из BWAV выберите **WAV**.
-4. По умолчанию результат сохраняется рядом с исходником. Для общей папки снимите галочку **Сохранить рядом с исходными файлами** и нажмите **Выбрать**.
-5. Нажмите **Конвертировать**. Результаты и причины пропусков появятся в журнале.
+*Screenshots show the Russian interface from 2.7.x. Some controls moved in 2.8.8.*
 
-## Поддерживаемые форматы
+## Quick start
 
-| Формат | Чтение | Запись |
+1. Run the EXE. If you downloaded the ZIP, extract it first.
+2. Drop files or a folder into the window, or use **Add files** or **Add folder**.
+
+   ![Drop area for files and folders](docs/drop.png)
+
+3. Select a track and press **Play**. Click the timeline to seek. If you hear no sound, use the speaker icon to choose an output device.
+
+   ![Preview controls and seek bar](docs/player.png)
+
+4. Choose an output format. For example, select **WAV** to extract voice clips from BWAV files.
+5. By default, each result is saved next to its source. To use one output folder, clear **Save next to source files** and click **Browse**.
+6. Click **Convert**. Check the activity log for results and skipped files.
+
+## Supported formats
+
+| Format | Read | Write |
 | --- | :---: | :---: |
-| WAV PCM 16 бит | Да | Да |
-| BRSTM, BCSTM, BFSTM | Да | Да |
-| BWAV, BCWAV, BFWAV | Да | Да |
-| IDSP, MP3, FLAC | Да | — |
+| 16-bit PCM WAV | Yes | Yes |
+| BRSTM, BCSTM, BFSTM | Yes | Yes |
+| BWAV, BCWAV, BFWAV | Yes | Yes |
+| IDSP, MP3, FLAC | Yes | — |
 
-Поддержка зависит от кодека внутри файла. BWAV с кодеком 2 можно прослушать и преобразовать в WAV через встроенный vgmstream. Для MP3 и FLAC требуются мультимедийные компоненты Windows. Промежуточный звук приводится к PCM 16 бит.
+Support depends on the codec inside each file. BWAV codec 2 supports preview and WAV export through the bundled vgmstream decoder. MP3 and FLAC input requires Windows media components and uses a 16-bit PCM intermediate.
 
-## Возможности
+## Features
 
-- Пакетная обработка папок и подпапок, просмотр сведений и отмена операций.
-- Предпрослушивание с перемоткой и выбором устройства Windows, WASAPI или waveOut.
-- Настройка цикла и каналов для игровых форматов.
-- Добавление 12 секунд тишины или обрезка последних 12 секунд каждой записи. При обрезке записи длиной 12 секунд и меньше пропускаются.
-- Тёмная и светлая темы, разворачиваемый журнал с автопрокруткой.
+- Batch processing of folders and subfolders, file inspection and cancellation.
+- Preview playback with seeking and Windows default, WASAPI or waveOut device selection.
+- Loop points and channel settings for game formats.
+- Append 12 seconds of silence or trim the final 12 seconds of each track. Trimming skips tracks of 12 seconds or less.
+- Light and dark themes, expandable activity log and automatic scrolling.
 
-## Проект
+## Project
 
-[Поддержать автора через PayPal](https://www.paypal.com/paypalme/CurtiSRustYx) · [Сообщить об ошибке](https://github.com/curtisrusty/Revolution-Audio-Converter/issues)
+[Support the author via PayPal](https://www.paypal.com/paypalme/CurtiSRustYx) · [Report an issue](https://github.com/curtisrusty/Revolution-Audio-Converter/issues)
 
-Движок основан на [OpenRevolution 2.9.0](https://github.com/ic-scm/openrevolution). [Лицензия проекта](LICENSE). Декодер [vgmstream](https://github.com/vgmstream/vgmstream) и его библиотеки поставляются в бинарном виде. [Условия vgmstream](vgmstream/COPYING).
+Based on [OpenRevolution 2.9.0](https://github.com/ic-scm/openrevolution). [Project license](LICENSE). The [vgmstream](https://github.com/vgmstream/vgmstream) decoder and its dependencies are distributed as binaries. [vgmstream license](vgmstream/COPYING).
