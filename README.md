@@ -8,7 +8,7 @@
 
 A Windows desktop app for Nintendo game audio. Extract voice clips, convert WAV, MP3 and FLAC inputs into game formats, and process entire folders in a single batch. The interface is available in English and Russian.
 
-![Revolution Audio Converter](docs/main-en.png)
+![Revolution Audio Converter](docs/main-en.png?v=2.8.8)
 
 ## Quick start
 
