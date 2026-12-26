@@ -1,0 +1,14 @@
+/*.exe
+/*.zip
+/*.pdb
+/*.obj
+/.zig-cache/
+/zig-out/
+/Converted/
+/Test/*.wav
+Thumbs.db
+.DS_Store
+
+/*.lib
+/source/*.lib
+/source/*.obj
