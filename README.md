@@ -10,7 +10,6 @@ A Windows desktop app for Nintendo game audio. Extract voice clips, convert WAV,
 
 ![Revolution Audio Converter](docs/main-en.png)
 
-*English interface illustrations based on version 2.8.8. File names and paths are examples.*
 ## Quick start
 
 1. Run the EXE. If you downloaded the ZIP, extract it first.
@@ -23,7 +22,13 @@ A Windows desktop app for Nintendo game audio. Extract voice clips, convert WAV,
    ![Preview controls and seek bar](docs/player-en.png)
 
 4. Choose an output format. For example, select **WAV** to extract voice clips from BWAV files.
+
+   ![Output format menu with WAV selected](docs/formats-en.png)
+
 5. By default, each result is saved next to its source. To use one output folder, clear **Save next to source files** and click **Browse**.
+
+   ![Output folder settings](docs/output-en.png)
+
 6. Click **Convert**. Check the activity log for results and skipped files.
 
 ## Supported formats
